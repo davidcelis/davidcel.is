@@ -1,0 +1,24 @@
+{
+  "name": "davidcel.is",
+  "dockerComposeFile": "compose.yaml",
+  "service": "app",
+  "workspaceFolder": "/rails",
+  "remoteUser": "rails",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": { "label": "Rails" }
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "postCreateCommand": "bin/setup",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "Shopify.ruby-lsp",
+        "testdouble.vscode-standard-ruby",
+        "bradlc.vscode-tailwindcss"
+      ]
+    }
+  }
+}
